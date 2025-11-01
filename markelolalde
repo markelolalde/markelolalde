@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markel's Travel Adventures</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; background-color: #f4f4f9; color: #333; }
+        header { background-color: #2b2b2b; color: #fff; padding: 20px 0; text-align: center; }
+        header h1 { margin: 0; font-size: 2.5em; }
+        nav { text-align: center; margin: 15px 0; }
+        nav a { margin: 0 10px; color: #2b2b2b; text-decoration: none; font-weight: bold; }
+        .container { width: 90%; max-width: 1000px; margin: 20px auto; }
+        .section { margin-bottom: 50px; }
+        .section h2 { color: #2b2b2b; }
+        .images { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 15px; }
+        .images img { width: calc(33% - 10px); border-radius: 10px; }
+        .card { background-color: #fff; padding: 15px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        footer { background-color: #2b2b2b; color: #fff; text-align: center; padding: 20px 0; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Markel's Travel Adventures</h1>
+    <p>Exploring the world with respect, curiosity, and fun!</p>
+</header>
+
+<nav>
+    <a href="#planning">Trip Planning</a>
+    <a href="#accommodation">Accommodation</a>
+    <a href="#landmarks">Landmarks & Entertainment</a>
+    <a href="#food">Culinary</a>
+    <a href="#culture">Culture</a>
+</nav>
+
+<div class="container">
+
+    <div class="section" id="planning">
+        <h2>Travel Trip Planning</h2>
+        <div class="card">
+            <p>Hi, I'm Markel, 17, a student in 2nd year of Bachillerato. I love studying and traveling! I've been to France and Liverpool, and now I'm dreaming about Monaco. Planning a trip is exciting! Make sure to book flights, hotels, and check travel insurance for safety. Don't forget to pack smartly and carry important items.</p>
+            <div class="images">
+                <img src="https://source.unsplash.com/300x200/?travel" alt="Travel planning">
+                <img src="https://source.unsplash.com/300x200/?luggage" alt="Packing luggage">
+                <img src="https://source.unsplash.com/300x200/?airplane" alt="Flight tickets">
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="accommodation">
+        <h2>Accommodation Options</h2>
+        <div class="card">
+            <p>In Monaco, you can choose from hotels, B&Bs, resorts, or even apartments. Here are some options:</p>
+            <ul>
+                <li>Luxury Hotel: €250/night</li>
+                <li>Cozy B&B: €120/night</li>
+                <li>Apartment: €150/night</li>
+            </ul>
+            <div class="images">
+                <img src="https://source.unsplash.com/300x200/?hotel" alt="Hotel">
+                <img src="https://source.unsplash.com/300x200/?bedroom" alt="B&B">
+                <img src="https://source.unsplash.com/300x200/?apartment" alt="Apartment">
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="landmarks">
+        <h2>Landmarks & Entertainment</h2>
+        <div class="card">
+            <p>Monaco is full of amazing places! Visit the Prince's Palace, the Oceanographic Museum, and the Monte Carlo Casino. For entertainment, enjoy local concerts, festivals, or nightclubs.</p>
+            <div class="images">
+                <img src="https://source.unsplash.com/300x200/?monaco" alt="Monaco city">
+                <img src="https://source.unsplash.com/300x200/?casino" alt="Casino">
+                <img src="https://source.unsplash.com/300x200/?festival" alt="Festival">
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="food">
+        <h2>Culinary Experiences</h2>
+        <div class="card">
+            <p>Monaco offers delicious cuisine. Try local seafood, French pastries, and Mediterranean dishes. Avoid unpasteurized products or raw foods if unsure of hygiene. Recommended restaurants include Café de Paris and Le Louis XV.</p>
+            <div class="images">
+                <img src="https://source.unsplash.com/300x200/?seafood" alt="Seafood">
+                <img src="https://source.unsplash.com/300x200/?pastry" alt="Pastry">
+                <img src="https://source.unsplash.com/300x200/?restaurant" alt="Restaurant">
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="culture">
+        <h2>Cultural Tips</h2>
+        <div class="card">
+            <p>Respect local traditions in Monaco. Greet politely, dress appropriately, and always be kind to locals. Remember tipping customs and etiquette at restaurants and hotels. Learn a few French phrases; it will impress the locals!</p>
+            <div class="images">
+                <img src="https://source.unsplash.com/300x200/?culture" alt="Cultural experience">
+                <img src="https://source.unsplash.com/300x200/?museum" alt="Museum">
+                <img src="https://source.unsplash.com/300x200/?heritage" alt="Heritage site">
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>X Reasons Why You Should Visit Monaco</h2>
+        <div class="card">
+            <ul>
+                <li>Stunning Mediterranean views</li>
+                <li>Rich culture and history</li>
+                <li>Luxury shopping and fine dining</li>
+                <li>Exciting landmarks and museums</li>
+                <li>Beautiful festivals and events</li>
+            </ul>
+            <p>Monaco is perfect for an unforgettable trip. Join me in my next adventure!</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2025 Markel's Travel Adventures | Join me on my next journey!</p>
+</footer>
+
+</body>
+</html>
